@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <meta name="description" content="A clean, responsive portfolio built using only HTML and CSS." />
+  <link rel="stylesheet" href="./style.css">
+  <!-- <style>
+    
+  </style> -->
+</head>
+<body>
+  <!-- ===== Nav ===== -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <div class="brand"><span class="dot" aria-hidden="true"></span><span>HARINI ANAND</span></div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="intro-heading">
+      <div>
+        <h1 id="intro-heading">Full stack Developer(Python)</h1>
+        <p>"Currently pursuing a Python Full Stack Development course, gaining hands-on experience in both front-end and back-end technologies."
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+          <a class="btn" href="./HARINI_RESUME (5).pdf" download>Download CV</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Quick facts">
+        <h2 style="margin:0 0 8px">Quick Snapshot</h2>
+        <div class="muted">Currently:Doing Full Stack Course at Besant Technology</div>
+        <div class="stack">
+          <div class="chip">Python</div>
+          <div class="chip">HTML</div>
+          <div class="chip">CSS</div>
+        
+          <div class="chip">SQL</div><br>
+          <div class="chip">Tailwind</div>
+          <div class="chip">Django</div>
+          
+        </div>
+      </aside>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" aria-labelledby="about-title">
+      <h2 class="section-title" id="about-title">About</h2>
+      <div class="about">
+        <div class="card">
+          <p>"I am currently learning Python Full Stack Development, building skills in front-end, back-end, and database management to create complete web applications."</p>
+          <p>Highlights:
+            <ul>
+              <li>Completed 3 projects: one in Python and two using MySQL.</li>
+              <li>Earned Cisco Certified Python Essentials credential</li>
+              <li>Achieved Typewriting Lower certification with distinction.</li>
+            </ul>
+          </p>
+        </div>
+        <div class="about-section-container">
+                <div class="about-section-container-left">
+                    <img src="./haruimage.jpg" alt="person">
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 class="section-title" id="skills-title">Skills</h2>
+      <div class="skills-grid" role="list">
+        <div role="listitem" class="skill">Python</div>
+        <div role="listitem" class="skill">Django</div>
+      
+        <div role="listitem" class="skill">HTML</div>
+        <div role="listitem" class="skill">CSS</div>
+        <!-- <div role="listitem" class="skill">UI/UX</div> -->
+        <div role="listitem" class="skill">JavaScript</div>
+        <div role="listitem" class="skill">Git/Github</div>
+        <!-- <div role="listitem" class="skill">MySQL</div>
+        <div role="listitem" class="skill">reactjs</div>
+        <div role="listitem" class="skill">Java script</div> -->
+        <!-- <div role="listitem" class="skill">Testing</div> -->
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 class="section-title" id="projects-title">Projects</h2>
+      <div class="projects" role="list">
+        <article class="project" role="listitem">
+          <div class="thumb" aria-hidden="true"></div>
+          <div class="content">
+            <h3>Robust Inventory Control Management</h3>
+            <p>A responsive dashboard for managing stock, orders and analytics. Built with Python, semantic HTML and modern, maintainable CSS.</p>
+            <span class="tag">Python</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Mysql</span>
+
+          </div>
+          <div class="links">
+            <!-- <a class="btn" href="#">Live</a> -->
+            <!-- <a  href="./Robust Inventory Control Management.pdf">Source</a> -->
+             <embed src="./python.pdf" type="application/pdf" width="300" height="300">
+            <!-- <a class="btn" href="file:///C:/Users/LENOVO/Desktop/Robust%20Inventory%20Control%20Management.pdf">Source</a> -->
+
+          </div>
+        </article>
+        <article class="project" role="listitem">
+          <div class="thumb" aria-hidden="true"></div>
+          <div class="content">
+            <h3>Motor Insurance Policy</h3>
+            <p>A Motor Insurance Policy in MySQL can be represented as a database table storing vehicle, owner, and coverage details, enabling easy policy management, renewals, and claims tracking.
+It helps insurers organize and query policy records efficiently for reporting and customer service.</p>
+            <span class="tag">MySql</span>
+            <!-- <span class="tag">CSS Grid</span>
+            <span class="tag">Flexbox</span> -->
+          </div>
+          <div class="links">
+             <embed src="./motor insurance policy.pdf" type="application/pdf" width="300" height="300">
+            
+          </div>
+        <!-- </article>
+        <article class="project" role="listitem">
+          <div class="thumb" aria-hidden="true"></div>
+          <div class="content">
+            <h3>Portfolio Template</h3>
+            <p>A minimal, accessible portfolio starter you can clone and customize within minutes.</p>
+            <span class="tag">BEM</span>
+            <span class="tag">No JS</span>
+            <span class="tag">Print‑ready</span>
+          </div>
+          <div class="links">
+            <a class="btn" href="#">Live</a>
+            <a class="btn" href="#">Source</a>
+          </div>
+        </article> -->
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 class="section-title" id="contact-title">Contact</h2>
+      <div class="contact">
+        <form method="post" action="mailto:you@gmail.com" enctype="text/plain">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project…" required></textarea>
+
+          <div style="margin-top:14px; display:flex; gap:10px; align-items:center">
+            <button class="btn primary" type="submit">Send</button>
+            <span class="note">This form uses <code>mailto:</code> (no JavaScript).</span>
+          </div>
+        </form>
+        <div class="card" style="border-radius:16px; border:1px solid var(--border); background:var(--card); padding:22px">
+          <p><strong>Get in touch</strong></p>
+          <p class="muted">Email: hariniananth2005@gmail.com<br>LinkedIn: https://www.linkedin.com/in/harini-anand-810612270<br>GitHub: https://github.com/HariniAnand2005</p>
+          <!-- <p>Prefer email? Click the button or write to me directly. I usually reply within 1–2 business days.</p> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    © <span id="year">2025</span> HARINI ANAND — All rights reserved.
+  </footer>
+</body>
+</html>
